@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/MarkdownPostLayout.astro
 title: 'My introduction for adding friends'
-pubDate: 2026-6-25
+date: 'June 25, 2026'
 description: 'This is a page introduces about me and what kind person I want to make friend with.'
 author: 'Logos'
 image:

@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/MarkdownPostLayout.astro
-title: 'Be Friends With Me'
-pubDate: 2026-11-4
+title: 'Be Friends with Me'
+date: 'November 4, 2026'
 description: 'This is a page introduces myself and what kind person I want to make friend with.'
 author: 'Logos'
 image:

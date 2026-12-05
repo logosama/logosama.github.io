@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/MarkdownPostLayout.astro
 title: 'Daily Goals Records'
-pubData: 2026-8-17
+date: 'August 17, 2026'
 description: 'This is a record page of my daily goals'
 author: 'Logos'
 image:

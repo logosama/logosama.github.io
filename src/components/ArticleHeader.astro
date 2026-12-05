@@ -1,0 +1,9 @@
+---
+const { frontmatter } = Astro.props;
+---
+
+  <div class='frontmatter'>
+    {frontmatter.title && <h1>{frontmatter.title}</h1>}
+    {frontmatter.date&& frontmatter.author && <p><i>{frontmatter.date} by {frontmatter.author}</i></p>}
+    {frontmatter.description && <p>{frontmatter.description}</p>}
+  </div>
