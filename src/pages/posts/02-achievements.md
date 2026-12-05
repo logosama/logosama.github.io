@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/MarkdownPostLayout.astro
-title: 'My achievements'
+title: 'My Achievements'
 date: 'December 5, 2026'
 description: '在这里记录下我的人生成就之类的，算是一些对自己的经历的简单记录吧'
 author: 'Logos'
