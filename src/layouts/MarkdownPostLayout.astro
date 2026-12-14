@@ -8,6 +8,5 @@ const { frontmatter } = Astro.props;
 <BaseLayout pageTitle={frontmatter.title}>
 <ArticleHeader frontmatter={frontmatter}></ArticleHeader>
   <slot />
-    
-    <a style="font-size: 2rem">THE END</a>
+  <a style="font-size: 2rem">THE END</a>
 </BaseLayout>
