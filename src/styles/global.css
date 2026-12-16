@@ -74,6 +74,36 @@ h1 {
 
   .menu {
   display: none;
+  }
+
 }
 
+.bg-layer {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background-image: url('/images/bg_mobile.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+  }
+
+.big-avatar {
+  width: 8rem;
+  height: 8rem;
+  border-radius: 50%;
+}
+
+.card {
+  padding: 1rem;
+  border-radius: 1rem;
+  background-color: #f3f3f3;
+  opacity: 80%;
+  border: none;
+  backdrop-filter: blur(12px);
+  box-shadow: .125rem .125em .5rem;
+}
+
+.emphasize {
+  color: #bd124b;
+  font-size: 1.5rem;
 }

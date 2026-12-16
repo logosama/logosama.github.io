@@ -2,17 +2,27 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 const pageTitle = "Home Page";
 ---
-<BaseLayout pageTitle={pageTitle}>
 <style>
-  p{font-size: 2rem},
+  #avatar-bio {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+  }
+
 </style>
-  <p>
-    Welcome! I'm Logos, or you can call me logosama. Nice to meet you!😆
-  </p>
-  <p>
-    This is my personal blog — I write about everything.
-  </p>
-  <p>
-    I love you, my friends! Enjoy your stay!🥳
-  </p>
+
+<BaseLayout pageTitle={pageTitle}>
+  <div class="bg-layer">
+  </div>
+
+  <div id="avatar-bio" class="card">
+    <img class="big-avatar" alt="Logos" src="https://avatars.githubusercontent.com/u/257352142?v=4" position="center">
+    <section id="bio">
+      <h2 class="emphasize"> Logosama Bio</h2>
+      <p>Make a gentle bubble, sink down the water.</p>
+    </section>
+  </div>
 </BaseLayout>

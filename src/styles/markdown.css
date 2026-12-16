@@ -49,10 +49,22 @@
   margin-bottom: 1rem;
 }
 
+.post-body a {
+  color: blue;
+  text-decoration: none;
+  border-bottom: 1px solid #c7d2fe;
+  padding-bottom: 0px;
+  transition: all 0.2s;
+}
+
+.post-body a:hover {
+  color: pink;
+  font-weight: bold;
+}
 
 .post-tail p#article-end {
   font-size: 2rem;
-  font-weight: bolder;
+  font-weight: bold;
 }
 
 .post-tail p.social-email {
