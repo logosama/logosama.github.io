@@ -1,46 +1,61 @@
 @import "tailwindcss";
 
-h1, h2, h3, h4, h5, h6 {
+.post-body h1, .post-body h2, .post-body h3, .post-body h4, .post-body h5, .post-body h6 {
   margin-top: 24px;
   margin-bottom: 16px;
   font-weight: 600;
   line-height: 1.25;
 }
 
-h1 {
+.post-body h1 {
   font-size: 2em;
   padding-bottom: .3em;
   border-bottom: 1px solid #d8dee4;
 }
 
-h2 {
+.post-body h2 {
   font-size: 1.5em;
   padding-bottom: .3em;
   border-bottom: 1px solid #d8dee4;
 }
 
-h3 { font-size: 1.25em; }
-h4 { font-size: 1em; }
-h5 { font-size: .875em; }
-h6 { font-size: .85em; color: #656d76; }
+.post-body h3 { font-size: 1.25em; }
+.post-body h4 { font-size: 1em; }
+.post-body h5 { font-size: .875em; }
+.post-body h6 { font-size: .85em; color: #656d76; }
 
-blockquote {
+.post-body blockquote {
   color: grey;
   margin: 0 0 1em 0;
   padding: 0 1em;
   border-left: 2px solid grey;
 }
 
-ol {
+.post-body ol {
   list-style-type: decimal;
   list-style-position: inside;
 }
 
-ul {
+.post-body ul {
   list-style-type: disc;
   list-style-position: inside;
 }
 
-ul.contains-task-list{
+.post-body ul.contains-task-list{
   list-style-type: none;
+}
+
+.post-body p {
+  margin-bottom: 1rem;
+}
+
+
+.post-tail p#article-end {
+  font-size: 2rem;
+  font-weight: bolder;
+}
+
+.post-tail p.social-email {
+  color: grey;
+  font-align: right;
 }

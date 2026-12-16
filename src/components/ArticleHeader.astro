@@ -2,8 +2,9 @@
 const { frontmatter } = Astro.props;
 ---
 
-  <div class='frontmatter'>
+  <div class='post-header'>
     {frontmatter.title && <h1>{frontmatter.title}</h1>}
-    {frontmatter.date&& frontmatter.author && <p><i>{frontmatter.date} by {frontmatter.author}</i></p>}
-    {frontmatter.description && <p>{frontmatter.description}</p>}
+    {frontmatter.date&& frontmatter.author && <p class="meta"><i>{frontmatter.date} by {frontmatter.author}</i></p>}
+    {frontmatter.description && <p id="description">{frontmatter.description}</p>}
+    <br/><hr/><br/>
   </div>

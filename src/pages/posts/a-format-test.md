@@ -24,8 +24,8 @@ tags: ['dev']
 - line 3
 
 # Link jump
-[Jump to About Page](../about)
+[Jump to About Page](/about/)
 
-[Jump to Hatsune Miku](05-Hatsune-Miku)
+[Jump to Hatsune Miku](/posts/05-Hatsune-Miku/)
 
 [Jump to 4399 games](https://www.4399.com)

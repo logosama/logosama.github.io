@@ -5,7 +5,7 @@ date: 'December 8, 2026'
 description: 'This is a page introduces myself and what kind person I want to make friend with.'
 author: 'Logos'
 image:
-tags: ["me", "blogging"]
+tags: ["me"]
 ---
 # All
 首先我希望你是一个健康的人，身心健康

@@ -1,12 +1,19 @@
 ---
 import BaseLayout from './BaseLayout.astro';
 import ArticleHeader from '../components/ArticleHeader.astro';
+import Social from '../components/Social.astro';
 import '../styles/markdown.css';
 
 const { frontmatter } = Astro.props;
 ---
 <BaseLayout pageTitle={frontmatter.title}>
 <ArticleHeader frontmatter={frontmatter}></ArticleHeader>
-  <slot />
-  <a style="font-size: 2rem">THE END</a>
+<div class="post-body">
+  <slot/>
+</div>
+
+<div class="post-tail">
+  <p id="article-end">THE END</p>
+  <Social platform='EMAIL' account='3435887377@qq.com'></Social>
+</div>
 </BaseLayout>

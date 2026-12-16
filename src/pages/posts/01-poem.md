@@ -5,7 +5,7 @@ date: 'December 5, 2026'
 description: 'Some poems, I am not professional, just for fun.'
 author: 'logos'
 image:
-tags: ["excerpt"]
+tags: ['fun']
 ---
 # Origin
 Long as the cosmos borned, pure and mysterious as itself.

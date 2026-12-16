@@ -1,22 +1,17 @@
 ---
-const { platform, username, ID } = Astro.props;
+const { platform, account} = Astro.props;
 ---
-<div class="link-group">
-  {platform && <a>{platform}</a>}
-  {username && <a>{username}</a>}
-  {ID && <a>{ID}</a>}
+<div class="social-link-group">
+  {platform && account && <a>{platform}:</a>  <a>{account}</a>}
 </div>
 
 <style>
-  .link-group {
-    display: flex;
-    flex-direction: column;
-    /* gap: 0.5rem; */
+  .social-link-group {
+    margin-top: 2rem;
+    text-align: right;
   }
   a {
-    padding: 0.2rem 1rem;
-    color: white;
-    background-color: #0d0950;
-    text-decoration: none;
+    color: grey;
+    font-size: 1rem;
   }
 </style>
